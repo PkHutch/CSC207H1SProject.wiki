@@ -1,1 +1,1 @@
-Welcome to the CSC207H1SProject wiki!
++ [Tutorials](https://github.com/PkHutch/CSC207H1SProject/wiki/Tutorials)
