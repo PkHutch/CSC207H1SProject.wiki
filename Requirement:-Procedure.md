@@ -1,4 +1,3 @@
-Procedure
 	> For clarity’s sake, the procedure goes from
 	> Ordering fascia from unknown origin to restock(Triggered if a certain Fascia has 5 or less stocking left) Purple events only occur if this condition is met
 	> Fascias arrive at the warehouse
