@@ -4,6 +4,6 @@
 
 +[Actions(Algorithms)](https://github.com/PkHutch/CSC207H1SProject/wiki/Actions)
 
-+[Objects(Class/files)](https://github.com/PkHutch/CSC207H1SProject/wiki/Objects)
++[Objects(Class/files)](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Objects)
 
 -----[return to last page](https://github.com/PkHutch/CSC207H1SProject/wiki)
