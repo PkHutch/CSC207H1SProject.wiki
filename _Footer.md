@@ -1,2 +1,2 @@
 ---
-[Requirements](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirements) | [Tutorials](https://github.com/PkHutch/CSC207H1SProject/wiki/Tutorials)
+[Home](https://github.com/PkHutch/CSC207H1SProject/wiki/Home) | [Requirements](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirements) | [Tutorials](https://github.com/PkHutch/CSC207H1SProject/wiki/Tutorials)
