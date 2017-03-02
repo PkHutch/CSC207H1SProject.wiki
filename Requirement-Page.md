@@ -4,4 +4,4 @@
 
 +[Objects(Class/files)](https://github.com/PkHutch/CSC207H1SProject/wiki/Objects)
 
------[return to last page](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement-Page)
+-----[return to last page](https://github.com/PkHutch/CSC207H1SProject/wiki)
