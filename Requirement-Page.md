@@ -1,5 +1,5 @@
-Procedure
++[Procedure](https://github.com/PkHutch/CSC207H1SProject/wiki/Procedure)
 
-Actions(Algorithms)
++[Actions(Algorithms)]()
 
-Objects(Class/files)
++[Objects(Class/files)]
