@@ -11,5 +11,3 @@ Procedure
 	> Fascia are placed into pallets 
 	> The chosen Pallets are then loaded onto a Truck
 	> The Truck delivers it and leave a log entry in the system.
-
-+[return to last page](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirements)
