@@ -6,6 +6,7 @@
 + [Overview](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Overview)
 + [Procedure](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Procedure)
 + [Warehouse](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Warehouse)
++ [Server](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Server)
 + [Worker](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Workers)
 + [Rack](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-rack)
 + [Stock](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Stock)
