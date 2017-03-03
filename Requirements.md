@@ -5,3 +5,4 @@
 + [Procedure](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Procedure)
 + [Warehouse](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Warehouse)
 + [Worker](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Workers)
++ [Stock](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Stock)
