@@ -4,7 +4,7 @@ N/A
 
 # Attributes
 
-SKU
+SKU (Stock Keeping Unit)
 
 # Description
 
