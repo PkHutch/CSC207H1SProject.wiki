@@ -8,9 +8,9 @@ N/A
 
 A warehouse has multiple [fax machine](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax-Machine)s, which receives [fax](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax)es.
 
-### Floor
+### [Floor](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor)
 
-A warehouse floor has the racks.
+A warehouse [floor](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor) contains the racks.
 
 ### Loading Bay
 
