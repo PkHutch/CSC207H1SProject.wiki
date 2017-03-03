@@ -4,7 +4,9 @@ N/A
 
 # Attributes
 
-SKU (Stock Keeping Unit)
+### SKU (Stock Keeping Unit)
+
+The unique number which represents the stock. It uniquely identifies what type a stock is.
 
 # Description
 
