@@ -1,6 +1,6 @@
 # Actions
 
-N / A
+N/A
 
 ### Upload Fax
 
