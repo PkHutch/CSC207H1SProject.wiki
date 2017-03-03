@@ -10,7 +10,7 @@ A warehouse has multiple [fax machine](https://github.com/PkHutch/CSC207H1SProje
 
 ### [Floor](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor)
 
-A warehouse [floor](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor) contains the racks.
+A warehouse [floor](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor) contains the [zone](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-zone)s.
 
 ### Loading Bay
 
