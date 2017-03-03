@@ -1,5 +1,7 @@
 # Actions
 
+N / A
+
 ### Upload Fax
 
 This sends the first [fax](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax) to the server of the warehouse that it belongs to, which can then create picking requests.
