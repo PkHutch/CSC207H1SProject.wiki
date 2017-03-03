@@ -1,13 +1,11 @@
 #Actions
 
-###Assemble
-
-Places 4 [Fascias](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fascia) into one pallet, all of them must have the same orientation value.
-
 # Attributes
 
-###something
+### Zones
 
+An arbitrary number of zones, but by default two zones, A and B.
 
 # Description
-The place where [Fascias](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fascia) are placed into Pallets.
+
+Similar to the warehouse, simply a container for the warehouse.
