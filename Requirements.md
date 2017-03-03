@@ -14,3 +14,4 @@
 + [Loading Bay](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Loading-Bay)
 + [Vehicles](https://www.google.com)
     + [ForkLift](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-ForkLift)
+    + [Truck](https://www.google.com)
