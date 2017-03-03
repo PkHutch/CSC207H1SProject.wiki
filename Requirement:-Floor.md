@@ -6,11 +6,11 @@ N/A
 
 ### Zones
 
-An arbitrary number of zones, but by default two zones, A and B.
+An arbitrary number of [zone](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-zone)s, but by default two [zone](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-zone)s, A and B.
 
 # Description
 
-Similar to a warehouse, simply a container for zones.
+Similar to a warehouse, simply a container for [zone](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-zone)s.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
@@ -24,11 +24,11 @@ N/A
 
 ### Aisles
 
-An arbitrary number of aisles, by default there are two aisles.
+An arbitrary number of [aisle](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-aisle)s, by default there are two [aisle](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-aisle)s.
 
 # Description
 
-Similar to a floor, simply a container for the aisles.
+Similar to a [floor](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor), simply a container for the [aisle](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-aisle)s.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
@@ -42,11 +42,11 @@ N/A
 
 ### Racks
 
-An arbitrary number of racks, by default there are three racks.
+An arbitrary number of [rack](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-rack)s, by default there are three [rack](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-rack)s.
 
 # Descriptions
 
-Similar to a zone, simply a container for the racks.
+Similar to a zone, simply a container for the [rack](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-rack)s.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
@@ -60,11 +60,11 @@ N/A
 
 ### Levels
 
-An arbitrary number of levels, by default there are four levels.
+An arbitrary number of [level](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-level)s, by default there are four [level](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-level)s.
 
 # Descriptions
 
-Similar to the aisles, simply a container for the levels.
+Similar to the aisles, simply a container for the [level](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Floor#requirement-level)s.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
