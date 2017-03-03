@@ -13,3 +13,17 @@ A boolean attribute that determines whether a worker is currently partaking in a
 # Description
 
 An abstract class that's meant to be the template of the specific workers.
+
+# Inheritance
+
+### Picker
+
+xxx
+
+### Sequencer
+
+xxx
+
+### Trucker
+
+xxx
