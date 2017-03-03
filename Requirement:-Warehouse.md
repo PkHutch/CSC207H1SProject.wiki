@@ -33,4 +33,3 @@ The workers fulfill the many different roles of the warehouse, facilitating acti
 Acts similar to a container, containing the entities that act within it. The loading bay was never mentioned, but seems reasonable considering trucks unload from the floor, and load to the reserve. The fax machines might belong in the server, but the server doesn't actually "exist" per se, and instead controls the logic for that warehouse. It controls basically all the decision making, whereas the workers do the actions. The fax machines communicate directly with the server.
 
 
----[Return to last page](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirements)
