@@ -6,7 +6,7 @@ N/A
 
 ### [Fax Machine](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax-Machine)s
 
-A warehouse has multiple [fax machine](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax-Machine)s, which receives faxes.
+A warehouse has multiple [fax machine](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax-Machine)s, which receives [fax](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax)es.
 
 ### Floor
 
