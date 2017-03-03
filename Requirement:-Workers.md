@@ -4,11 +4,13 @@
 
 Takes a command from the server and execute it according to which specific worker you are.
 
+### Update Status
+
+Updates the server with the status of the worker.
+
 # Attributes
 
-###Is_Working
-
-A boolean attribute that determines whether a worker is currently partaking in a job at this moment
+N/A
 
 # Description
 
