@@ -4,9 +4,9 @@ N/A
 
 # Attributes
 
-### Fax Machines
+### [Fax Machine](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax-Machine)s
 
-A fax machine receives faxes.
+A warehouse has multiple [fax machine](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax-Machine)s, which receives faxes.
 
 ### Floor
 
