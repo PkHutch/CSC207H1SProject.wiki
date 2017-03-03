@@ -2,13 +2,13 @@
 
 ### Upload Fax
 
-This sends the fax to the server of the warehouse that it belongs to, which can then create picking requests.
+This sends the first [fax](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax) to the server of the warehouse that it belongs to, which can then create picking requests.
 
 # Attributes
 
-### Fax
+### [Fax](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax)es
 
-The current fax that has been send to the fax machine, which contains a single order.
+The current [fax](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirement:-Fax)es that have been sent to the fax machine, which contains a single order.
 
 # Description
 
