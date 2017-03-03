@@ -1,3 +1,2 @@
 Briefly: The program will run a simulation of the events in the warehouse. The warehouse contains a warehouse floor and a reserve. The warehouse floor contains pallets which contain fascia. The fascia are loaded on to different pallets in a truck. The fascia are loaded to the different pallets by the pickers. The pickers unload from their fork lifts, which were initially unloaded from the warehouse pallets onto the fork lift that the picker drives. The fascia loaded are determined by the orders. The orders are given by faxes, which come from fax machines. The warehouse floor is loaded by the reserve.
 
----[Return to last page](https://github.com/PkHutch/CSC207H1SProject/wiki/Requirements)
